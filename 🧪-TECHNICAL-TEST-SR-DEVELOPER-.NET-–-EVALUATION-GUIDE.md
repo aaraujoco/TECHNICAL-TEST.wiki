@@ -26,19 +26,23 @@
         </tr>
         <tr>
             <td>Dapper</td>
-            <td>Is a simple, high-performance micro-ORM (Object-Relational Mapper) for .NET. It is developed by the team at Stack Overflow and is widely used when you want direct SQL execution with better performance than full ORMs like Entity Framework, while still enjoying strong mapping capabilities.</td>
+            <td>Simple, high-performance micro-ORM (Object-Relational Mapper) for .NET. It is developed by the team at Stack Overflow and is widely used when you want direct SQL execution with better performance than full ORMs like Entity Framework, while still enjoying strong mapping capabilities.</td>
         </tr>
         <tr>
             <td>Ocelot</td>
-            <td>Is an open-source API Gateway built specifically for the .NET platform, designed to unify and manage internal microservices or downstream APIs through a single entry point.</td>
+            <td>Open-source API Gateway built specifically for the .NET platform, designed to unify and manage internal microservices or downstream APIs through a single entry point.</td>
         </tr>
         <tr>
             <td>Entity Framework (EF)</td>
-            <td>Is an open-source Object-Relational Mapper (ORM) developed by Microsoft for .NET. It allows developers to work with a database using .NET objects, eliminating most of the data-access code you'd typically write using SQL.</td>
+            <td>Open-source Object-Relational Mapper (ORM) developed by Microsoft for .NET. It allows developers to work with a database using .NET objects, eliminating most of the data-access code you'd typically write using SQL.</td>
         </tr>
         <tr>
             <td>FluentValidation</td>
-            <td>is a popular .NET library used to apply strongly-typed validation rules to your objects using a fluent (readable, chainable) syntax. It's commonly used in ASP.NET Core applications to validate models in services, controllers, or API endpoints.</td>
+            <td>Popular .NET library used to apply strongly-typed validation rules to your objects using a fluent (readable, chainable) syntax. It's commonly used in ASP.NET Core applications to validate models in services, controllers, or API endpoints.</td>
+        </tr>
+        <tr>
+            <td>MediatR</td>
+            <td>Simple but powerful library that helps implement the Mediator pattern in .NET. It promotes clean architecture by decoupling request senders from handlers, making code more maintainable, testable, and organized.</td>
         </tr>
         <tr>
             <td>Visual Studio</td>
