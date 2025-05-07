@@ -104,7 +104,7 @@
   <li><strong>Domain</strong>: Contains core business entities, value objects, interfaces, and domain-specific exceptions.</li>
   <li><strong>Application</strong>: Houses use cases, services, DTOs, commands, and queries (optionally using MediatR).</li>
   <li><strong>Infrastructure</strong>: Implements data access logic (using Dapper or Entity Framework), repository interfaces, and configuration services.</li>
-  <li><strong>Presentation</strong>: (Optional) If included, handles the API layer, controllers, request validation (e.g., FluentValidation), and AutoMapper profiles.</li>
+  <li><strong>Presentation</strong>: If included, handles the API layer, controllers, request validation (e.g., FluentValidation), and AutoMapper profiles.</li>
   <li><strong>Tests</strong>: Contains unit and integration tests using NUnit and mocking tools like Moq.</li>
 </ul>
 
@@ -129,7 +129,10 @@
 │
 ├── /Infrastructure
 │   └── Repositories, Data Access, Connection Providers
-│
+|
+│├── /Presentation
+│   └── controllers, request validation (FluentValidation), and AutoMapper profiles.
+|
 ├── /Tests
 │   └── NUnit Unit Tests
 │
