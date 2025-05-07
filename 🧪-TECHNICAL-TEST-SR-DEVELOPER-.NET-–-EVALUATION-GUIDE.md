@@ -347,3 +347,51 @@
   <li><strong>Centralized Security:</strong> Authentication and authorization are handled consistently.</li>
   <li><strong>Observability:</strong> Logs, tracing, and error handling are easier to manage.</li>
 </ul>
+</br>
+<h2>🚀 Setup Instructions</h2>
+
+<h3>✅ 1. Clone the repository</h3>
+<pre><code>git clone https://github.com/YOUR_ORG/YOUR_REPO_NAME.git
+cd YOUR_REPO_NAME
+</code></pre>
+
+<h3>✅ 2. Create the database</h3>
+<ol>
+  <li>Open SQL Server Management Studio (SSMS).</li>
+  <li>Create a new database named (e.g.): <code>PropertyManagementDb</code></li>
+  <li>Execute the SQL script located in <code>/DatabaseScripts/Init.sql</code> (or the appropriate file containing schema and procedures).</li>
+</ol>
+<p><strong>Note:</strong> Ensure the SQL user has sufficient privileges (e.g., <code>db_owner</code>).</p>
+
+<h3>✅ 3. Configure the connection string</h3>
+<p>Open <code>appsettings.Development.json</code> or <code>appsettings.json</code> and edit:</p>
+<pre><code>"ConnectionStrings": {
+  "DefaultConnection": "Server=localhost;Database=PropertyManagementDb;Trusted_Connection=True;"
+}
+</code></pre>
+<p>Or use environment variables / <code>dotnet user-secrets</code> in production.</p>
+
+<h3>✅ 4. Restore dependencies</h3>
+<pre><code>dotnet restore</code></pre>
+
+<h3>✅ 5. Build the solution</h3>
+<pre><code>dotnet build</code></pre>
+
+<h3>✅ 6. Run the application</h3>
+<p>Navigate to your API project folder, for example:</p>
+<pre><code>cd src/PropertyManagement.Api
+dotnet run
+</code></pre>
+<p>The API will run on <code>https://localhost:5001</code> or <code>http://localhost:5000</code>.</p>
+
+<h3>✅ 7. Run the tests (optional)</h3>
+<pre><code>dotnet test</code></pre>
+
+<h3>🛠 Notes</h3>
+<ul>
+  <li>Ensure SQL Server is running.</li>
+  <li>Use Visual Studio 2022 or higher.</li>
+  <li>For EF Core Migrations (optional):</li>
+</ul>
+<pre><code>dotnet ef database update</code></pre>
+
