@@ -252,13 +252,6 @@
     </ul>
   </li>
 
-  <li><strong>Authorization</strong>:
-    <ul>
-      <li>Role-based access control (RBAC) was implemented to restrict access to endpoints based on user roles.</li>
-      <li>Custom policies were defined where necessary to enforce business-specific access rules.</li>
-    </ul>
-  </li>
-
   <li><strong>Password & Account Security</strong>:
     <ul>
       <li>Strong password requirements were enforced via ASP.NET Identity configuration (length, digits, uppercase, etc.).</li>
