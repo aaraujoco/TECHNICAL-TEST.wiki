@@ -354,6 +354,7 @@
 <pre><code>git clone https://github.com/YOUR_ORG/YOUR_REPO_NAME.git
 cd YOUR_REPO_NAME
 </code></pre>
+![Captura de pantalla 2025-05-07 185722](https://github.com/user-attachments/assets/7faf57bc-42e7-49d6-9d9c-ed4a46988771)
 
 <h3>✅ 2. Create the database</h3>
 <ol>
