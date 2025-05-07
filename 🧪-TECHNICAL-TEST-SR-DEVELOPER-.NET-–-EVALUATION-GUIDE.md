@@ -33,6 +33,10 @@
             <td>Is an open-source API Gateway built specifically for the .NET platform, designed to unify and manage internal microservices or downstream APIs through a single entry point.</td>
         </tr>
         <tr>
+            <td>Entity Framework (EF)</td>
+            <td>Is an open-source Object-Relational Mapper (ORM) developed by Microsoft for .NET. It allows developers to work with a database using .NET objects, eliminating most of the data-access code you'd typically write using SQL.</td>
+        </tr>
+        <tr>
             <td>Visual Studio</td>
             <td>IDE (recommended for running the solution)</td>
         </tr>
