@@ -141,7 +141,7 @@
 </code>
 </pre>
 </br>
-h2>✅ Best Practices Applied</h2>
+<h2>✅ Best Practices Applied</h2>
 
 <p>During the development of the technical test, best practices were actively followed to ensure high-quality, maintainable, and scalable code.</p>
 
