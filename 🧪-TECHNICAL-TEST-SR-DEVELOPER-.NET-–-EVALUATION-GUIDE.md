@@ -95,21 +95,25 @@
   <li>Tests can be run using <code>dotnet test</code> or within Visual Studio</li>
 </ul>
 
-## 📂 Project Structure (Expected)
+<h2>📂 Project Structure (Expected)</h2>
 
+<pre>
+<code>
 /ProjectRoot
 │
 ├── /Domain
-│ └── Entity Models, Interfaces, Custom Exceptions
+│   └── Entity Models, Interfaces, Custom Exceptions
 │
 ├── /Application
-│ └── DTOs, Use Cases, Business Logic
+│   └── DTOs, Use Cases, Business Logic
 │
 ├── /Infrastructure
-│ └── Repositories, Data Access, Connection Providers
+│   └── Repositories, Data Access, Connection Providers
 │
 ├── /Tests
-│ └── NUnit Unit Tests
+│   └── NUnit Unit Tests
 │
 ├── appsettings.json
 ├── README.md
+</code>
+</pre>
