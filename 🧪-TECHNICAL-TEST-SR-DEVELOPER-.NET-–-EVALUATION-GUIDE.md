@@ -27,11 +27,11 @@ Welcome to the TECHNICAL-TEST wiki!
         </tr>
         <tr>
             <td>Dapper</td>
-            <td>Lightweight ORM</td>
+            <td>Is a simple, high-performance micro-ORM (Object-Relational Mapper) for .NET. It is developed by the team at Stack Overflow and is widely used when you want direct SQL execution with better performance than full ORMs like Entity Framework, while still enjoying strong mapping capabilities.</td>
         </tr>
         <tr>
             <td>Ocelot</td>
-            <td>is an open-source API Gateway built specifically for the .NET platform, designed to unify and manage internal microservices or downstream APIs through a single entry point.</td>
+            <td>Is an open-source API Gateway built specifically for the .NET platform, designed to unify and manage internal microservices or downstream APIs through a single entry point.</td>
         </tr>
         <tr>
             <td>Visual Studio</td>
