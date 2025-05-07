@@ -1,4 +1,4 @@
-
+</br>
 <h2>🛠️ Required Technologies & Tools</h2>
 <table border="1" cellpadding="8" cellspacing="0">
     <thead>
@@ -192,6 +192,48 @@
     <ul>
       <li>Meaningful commit messages were used to describe changes clearly.</li>
       <li>Each feature was developed in isolation using separate branches to maintain a clean history.</li>
+    </ul>
+  </li>
+</ul>
+</br>
+<h2>🔐 Security</h2>
+
+<p>Security was a key focus in the development of the application, and proper authentication and authorization mechanisms were implemented using ASP.NET Core Identity.</p>
+
+<ul>
+  <li><strong>Authentication</strong>:
+    <ul>
+      <li>ASP.NET Core Identity was configured to manage user accounts, login, password hashing, and token generation.</li>
+      <li>JWT (JSON Web Token) Bearer authentication was used for stateless and scalable API access.</li>
+      <li>Secure token generation and validation was handled using symmetric keys stored securely in configuration.</li>
+    </ul>
+  </li>
+
+  <li><strong>Authorization</strong>:
+    <ul>
+      <li>Role-based access control (RBAC) was implemented to restrict access to endpoints based on user roles.</li>
+      <li>Custom policies were defined where necessary to enforce business-specific access rules.</li>
+    </ul>
+  </li>
+
+  <li><strong>Password & Account Security</strong>:
+    <ul>
+      <li>Strong password requirements were enforced via ASP.NET Identity configuration (length, digits, uppercase, etc.).</li>
+      <li>Account lockout and email confirmation were configured to protect against brute-force attacks and impersonation.</li>
+    </ul>
+  </li>
+
+  <li><strong>Secure Configuration</strong>:
+    <ul>
+      <li>All sensitive values such as connection strings and JWT secrets were stored in <code>appsettings.json</code> or injected via environment variables.</li>
+      <li>Configuration values were accessed securely using the built-in <code>IConfiguration</code> interface.</li>
+    </ul>
+  </li>
+
+  <li><strong>Data Protection</strong>:
+    <ul>
+      <li>User data and authentication tokens were transmitted over HTTPS only.</li>
+      <li>No sensitive data was exposed in logs or error responses.</li>
     </ul>
   </li>
 </ul>
