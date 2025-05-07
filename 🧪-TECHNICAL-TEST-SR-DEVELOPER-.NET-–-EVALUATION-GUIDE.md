@@ -140,4 +140,59 @@
 ├── README.md
 </code>
 </pre>
+</br>
+<h2>✅ Best Practices</h2>
+
+<ul>
+  <li><strong>Code Quality</strong>: 
+    <ul>
+      <li>Use consistent naming conventions (e.g., PascalCase for classes, camelCase for variables).</li>
+      <li>Apply SOLID principles for maintainable and scalable code.</li>
+      <li>Use regions only where they genuinely help with readability.</li>
+    </ul>
+  </li>
+
+  <li><strong>Error Handling</strong>:
+    <ul>
+      <li>Never swallow exceptions silently—log or rethrow appropriately.</li>
+      <li>Use custom exception types for domain-specific errors.</li>
+    </ul>
+  </li>
+
+  <li><strong>Architecture</strong>:
+    <ul>
+      <li>Keep domain logic free from infrastructure dependencies.</li>
+      <li>Use interfaces and abstractions to decouple services.</li>
+    </ul>
+  </li>
+
+  <li><strong>Async Programming</strong>:
+    <ul>
+      <li>Use <code>async/await</code> for all I/O-bound operations.</li>
+      <li>Avoid <code>.Result</code> and <code>.Wait()</code> to prevent deadlocks.</li>
+    </ul>
+  </li>
+
+  <li><strong>Database Access</strong>:
+    <ul>
+      <li>Use parameterized queries to avoid SQL injection.</li>
+      <li>Prefer stored procedures for complex data operations.</li>
+    </ul>
+  </li>
+
+  <li><strong>Testing</strong>:
+    <ul>
+      <li>Write unit tests for all core business logic.</li>
+      <li>Use mocking frameworks like Moq for dependency isolation.</li>
+      <li>Ensure tests cover both success and failure scenarios.</li>
+    </ul>
+  </li>
+
+  <li><strong>Version Control</strong>:
+    <ul>
+      <li>Write meaningful commit messages.</li>
+      <li>Use feature branches for isolated development.</li>
+    </ul>
+  </li>
+</ul>
 
