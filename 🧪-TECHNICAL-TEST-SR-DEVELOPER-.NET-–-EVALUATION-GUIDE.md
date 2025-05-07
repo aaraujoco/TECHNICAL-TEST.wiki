@@ -95,6 +95,26 @@
   <li>Tests can be run using <code>dotnet test</code> or within Visual Studio</li>
 </ul>
 
+<h2>🏗️ Architecture</h2>
+
+<p>This project follows a layered architecture that separates concerns across different responsibilities to improve maintainability, testability, and scalability.</p>
+
+<h3>🔸 Layers</h3>
+<ul>
+  <li><strong>Domain</strong>: Contains core business entities, value objects, interfaces, and domain-specific exceptions.</li>
+  <li><strong>Application</strong>: Houses use cases, services, DTOs, commands, and queries (optionally using MediatR).</li>
+  <li><strong>Infrastructure</strong>: Implements data access logic (using Dapper or Entity Framework), repository interfaces, and configuration services.</li>
+  <li><strong>Presentation</strong>: (Optional) If included, handles the API layer, controllers, request validation (e.g., FluentValidation), and AutoMapper profiles.</li>
+  <li><strong>Tests</strong>: Contains unit and integration tests using NUnit and mocking tools like Moq.</li>
+</ul>
+
+<h3>🔧 Key Concepts</h3>
+<ul>
+  <li><strong>Dependency Injection</strong>: Ensures decoupling between layers by injecting abstractions instead of concrete implementations.</li>
+  <li><strong>Clean Architecture Principles</strong>: Business logic is isolated from infrastructure and frameworks.</li>
+  <li><strong>Asynchronous Programming</strong>: All I/O operations follow async/await patterns for performance.</li>
+</ul>
+
 <h2>📂 Project Structure</h2>
 
 <pre>
@@ -117,3 +137,4 @@
 ├── README.md
 </code>
 </pre>
+
