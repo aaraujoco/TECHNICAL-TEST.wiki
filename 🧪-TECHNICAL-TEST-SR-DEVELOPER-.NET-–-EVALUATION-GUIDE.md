@@ -141,58 +141,57 @@
 </code>
 </pre>
 </br>
-<h2>✅ Best Practices</h2>
+h2>✅ Best Practices Applied</h2>
+
+<p>During the development of the technical test, best practices were actively followed to ensure high-quality, maintainable, and scalable code.</p>
 
 <ul>
-  <li><strong>Code Quality</strong>: 
+  <li><strong>Code Quality</strong>:
     <ul>
-      <li>Use consistent naming conventions (e.g., PascalCase for classes, camelCase for variables).</li>
-      <li>Apply SOLID principles for maintainable and scalable code.</li>
-      <li>Use regions only where they genuinely help with readability.</li>
+      <li>Consistent naming conventions (PascalCase for types, camelCase for variables) were used across the solution.</li>
+      <li>SOLID principles guided the design of services, ensuring separation of concerns and flexibility through abstraction.</li>
+      <li>Clean and readable formatting was maintained using .editorconfig and IDE conventions.</li>
     </ul>
   </li>
 
   <li><strong>Error Handling</strong>:
     <ul>
-      <li>Never swallow exceptions silently—log or rethrow appropriately.</li>
-      <li>Use custom exception types for domain-specific errors.</li>
+      <li>Custom exception classes were created to handle domain-specific errors cleanly.</li>
+      <li>Try/catch blocks were implemented around risky operations, and errors were logged properly for traceability.</li>
     </ul>
   </li>
 
   <li><strong>Architecture</strong>:
     <ul>
-      <li>Keep domain logic free from infrastructure dependencies.</li>
-      <li>Use interfaces and abstractions to decouple services.</li>
+      <li>The project structure followed Clean Architecture principles, separating domain, application, and infrastructure concerns.</li>
+      <li>Dependency Injection was used to decouple components and allow for easier testing and maintenance.</li>
     </ul>
   </li>
 
-  <li><strong>Async Programming</strong>:
+  <li><strong>Asynchronous Programming</strong>:
     <ul>
-      <li>Use <code>async/await</code> for all I/O-bound operations.</li>
-      <li>Avoid <code>.Result</code> and <code>.Wait()</code> to prevent deadlocks.</li>
+      <li>All service and repository methods were implemented using <code>async/await</code> to improve responsiveness and scalability.</li>
     </ul>
   </li>
 
-  <li><strong>Database Access</strong>:
+  <li><strong>Secure and Efficient Data Access</strong>:
     <ul>
-      <li>Use parameterized queries to avoid SQL injection.</li>
-      <li>Prefer stored procedures for complex data operations.</li>
+      <li>Parameterized queries and stored procedures were used to prevent SQL injection and optimize query performance.</li>
+      <li>Dapper was used for lightweight and efficient database interactions.</li>
     </ul>
   </li>
 
   <li><strong>Testing</strong>:
     <ul>
-      <li>Write unit tests for all core business logic.</li>
-      <li>Use mocking frameworks like Moq for dependency isolation.</li>
-      <li>Ensure tests cover both success and failure scenarios.</li>
+      <li>NUnit was used to write unit tests covering the core business logic and edge cases.</li>
+      <li>Dependencies were mocked using Moq to isolate test scenarios and assert behaviors independently.</li>
     </ul>
   </li>
 
   <li><strong>Version Control</strong>:
     <ul>
-      <li>Write meaningful commit messages.</li>
-      <li>Use feature branches for isolated development.</li>
+      <li>Meaningful commit messages were used to describe changes clearly.</li>
+      <li>Each feature was developed in isolation using separate branches to maintain a clean history.</li>
     </ul>
   </li>
 </ul>
-
