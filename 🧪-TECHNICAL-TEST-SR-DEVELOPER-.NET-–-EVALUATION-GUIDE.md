@@ -55,7 +55,7 @@
     </tbody>
 </table>
 </br>
-<h2>🔍 Evaluation Criteria</h2>
+<h2>🔍 Criteria for development</h2>
 
 <h3>✅ 1. Code Quality</h3>
 <ul>
@@ -95,7 +95,7 @@
   <li>Tests can be run using <code>dotnet test</code> or within Visual Studio</li>
 </ul>
 
-<h2>📂 Project Structure (Expected)</h2>
+<h2>📂 Project Structure</h2>
 
 <pre>
 <code>
