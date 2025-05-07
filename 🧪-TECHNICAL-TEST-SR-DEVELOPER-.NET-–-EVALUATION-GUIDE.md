@@ -37,6 +37,10 @@
             <td>Is an open-source Object-Relational Mapper (ORM) developed by Microsoft for .NET. It allows developers to work with a database using .NET objects, eliminating most of the data-access code you'd typically write using SQL.</td>
         </tr>
         <tr>
+            <td>FluentValidation</td>
+            <td>is a popular .NET library used to apply strongly-typed validation rules to your objects using a fluent (readable, chainable) syntax. It's commonly used in ASP.NET Core applications to validate models in services, controllers, or API endpoints.</td>
+        </tr>
+        <tr>
             <td>Visual Studio</td>
             <td>IDE (recommended for running the solution)</td>
         </tr>
