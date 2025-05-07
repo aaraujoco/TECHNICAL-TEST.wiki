@@ -45,6 +45,10 @@
             <td>Simple but powerful library that helps implement the Mediator pattern in .NET. It promotes clean architecture by decoupling request senders from handlers, making code more maintainable, testable, and organized.</td>
         </tr>
         <tr>
+            <td>AutoMapper</td>
+            <td>.NET library that automatically maps one object type to another. It's especially useful for converting between domain models, DTOs, and view models, reducing boilerplate code.</td>
+        </tr>
+        <tr>
             <td>Visual Studio</td>
             <td>IDE (recommended for running the solution)</td>
         </tr>
