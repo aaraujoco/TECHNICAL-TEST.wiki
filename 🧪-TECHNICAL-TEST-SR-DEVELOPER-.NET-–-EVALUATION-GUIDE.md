@@ -196,6 +196,49 @@
   </li>
 </ul>
 </br>
+<h2>🚀 Manage Performance</h2>
+
+<p>Performance management was an essential part of the project implementation. Several techniques and optimizations were applied to ensure fast, efficient, and scalable operations across all application layers.</p>
+
+<ul>
+  <li><strong>Asynchronous Programming</strong>:
+    <ul>
+      <li>All I/O-bound operations (database access, file handling) were implemented using <code>async/await</code> to avoid thread blocking and improve scalability.</li>
+      <li><code>ConfigureAwait(false)</code> was used in library code where synchronization context was not required, optimizing execution flow.</li>
+    </ul>
+  </li>
+
+  <li><strong>Optimized Data Queries</strong>:
+    <ul>
+      <li>Only required columns were retrieved in queries using projections to minimize payload and improve query speed.</li>
+      <li>Stored procedures were used to encapsulate and optimize complex data logic directly in the database layer.</li>
+      <li>SQL indexes were used to enhance filtering and sorting performance in frequently queried columns.</li>
+    </ul>
+  </li>
+
+  <li><strong>Efficient Resource Management</strong>:
+    <ul>
+      <li>Database connections were properly managed and disposed using <code>using</code> statements and scoped services.</li>
+      <li>Dependency injection was configured with appropriate lifetimes (<code>Scoped</code>, <code>Transient</code>, <code>Singleton</code>) to reduce memory pressure and promote reuse.</li>
+    </ul>
+  </li>
+
+  <li><strong>Logging and Profiling</strong>:
+    <ul>
+      <li>Structured logging with Serilog was integrated to track execution time and performance bottlenecks.</li>
+      <li>Critical operations and endpoints were monitored to help with diagnostics and future tuning.</li>
+    </ul>
+  </li>
+
+  <li><strong>Scalability</strong>:
+    <ul>
+      <li>The application design followed clean and layered architecture to enable horizontal scaling and clear separation of concerns.</li>
+      <li>Service boundaries were respected to allow for future microservice or distributed architecture migration if needed.</li>
+    </ul>
+  </li>
+</ul>
+
+</br>
 <h2>🔐 Security</h2>
 
 <p>Security was a key focus in the development of the application, and proper authentication and authorization mechanisms were implemented using ASP.NET Core Identity.</p>
