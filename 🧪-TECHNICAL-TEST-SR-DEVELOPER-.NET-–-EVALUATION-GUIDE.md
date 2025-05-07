@@ -54,3 +54,43 @@
         </tr>
     </tbody>
 </table>
+</br>
+<h2>🔍 Evaluation Criteria</h2>
+
+<h3>✅ 1. Code Quality</h3>
+<ul>
+  <li>Clean, readable, and consistent formatting</li>
+  <li>Proper use of SOLID principles</li>
+  <li>Correct use of interfaces and dependency injection</li>
+  <li>Proper error handling and logging (where applicable)</li>
+</ul>
+
+<h3>✅ 2. .NET 8 Features</h3>
+<ul>
+  <li>Use of modern .NET 8 constructs</li>
+  <li>Async/await usage</li>
+  <li>Nullable reference types where appropriate</li>
+</ul>
+
+<h3>✅ 3. SQL Server Usage</h3>
+<ul>
+  <li>Proper table creation with constraints and relationships</li>
+  <li>Use of stored procedures for data operations</li>
+  <li>Efficiency of queries</li>
+  <li>Secure parameter handling</li>
+</ul>
+
+<h3>✅ 4. Unit Testing with NUnit</h3>
+<ul>
+  <li>Test methods are descriptive and cover main logic paths</li>
+  <li>Use of assertions (Assert.That, Assert.IsTrue, etc.)</li>
+  <li>Mocking dependencies where needed (e.g., Moq or FakeObjects)</li>
+  <li>Coverage of edge cases and error scenarios</li>
+</ul>
+
+<h3>✅ 5. Execution & Setup</h3>
+<ul>
+  <li>Application builds and runs successfully</li>
+  <li>Database schema and test data can be created easily</li>
+  <li>Tests can be run using <code>dotnet test</code> or within Visual Studio</li>
+</ul>
