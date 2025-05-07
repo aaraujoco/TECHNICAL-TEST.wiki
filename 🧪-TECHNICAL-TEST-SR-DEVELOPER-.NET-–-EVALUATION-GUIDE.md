@@ -273,3 +273,75 @@
     </ul>
   </li>
 </ul>
+</BR>
+<h2>🧱 Microservices Architecture Overview</h2>
+
+<p>This project adopts a modern, scalable <strong>microservices architecture</strong> designed for real estate management. Each service is independently deployable and responsible for a specific business domain, enabling maintainability, flexibility, and secure operations.</p>
+
+<h3>🔷 1. API Gateway</h3>
+<ul>
+  <li><strong>Purpose:</strong> Acts as a single entry point for all external client requests.</li>
+  <li><strong>Responsibilities:</strong>
+    <ul>
+      <li>Routes requests to the appropriate downstream services.</li>
+      <li>Handles authentication, authorization, logging, and throttling.</li>
+      <li>Supports API versioning, CORS, and request aggregation.</li>
+    </ul>
+  </li>
+  <li><strong>Technology:</strong> Ocelot for .NET</li>
+</ul>
+
+<h3>🔐 2. Security API (Identity Service)</h3>
+<ul>
+  <li><strong>Purpose:</strong> Manages authentication and authorization.</li>
+  <li><strong>Responsibilities:</strong>
+    <ul>
+      <li>User and role management with ASP.NET Core Identity.</li>
+      <li>JWT-based authentication and token issuance.</li>
+      <li>Endpoint protection via role- or policy-based authorization.</li>
+    </ul>
+  </li>
+  <li><strong>Technologies:</strong> ASP.NET Core Identity, JWT Authentication</li>
+</ul>
+
+<h3>🏠 3. Property Management API</h3>
+<ul>
+  <li><strong>Purpose:</strong> Manages the core business logic related to real estate properties.</li>
+  <li><strong>Responsibilities:</strong>
+    <ul>
+      <li>Create, update, delete, and retrieve property records.</li>
+      <li>Enforces domain rules and validations using clean architecture principles.</li>
+      <li>Integrates with the Property Trace Service to enrich property data.</li>
+    </ul>
+  </li>
+  <li><strong>Patterns:</strong> Clean Architecture, CQRS with MediatR, DDD</li>
+</ul>
+
+<h3>🧾 4. Property Trace Service</h3>
+<ul>
+  <li><strong>Purpose:</strong> Provides historical traceability and property transaction logs.</li>
+  <li><strong>Responsibilities:</strong>
+    <ul>
+      <li>Stores and retrieves property trace events such as sales, tax changes, and valuation history.</li>
+      <li>Exposes REST endpoints for consumption by the Property Management API.</li>
+      <li>Operates through stored procedures for performance and data integrity.</li>
+    </ul>
+  </li>
+  <li><strong>Database:</strong> SQL Server with stored procedures</li>
+</ul>
+
+<h3>🔌 Infrastructure & Communication</h3>
+<ul>
+  <li><strong>Database:</strong> SQL Server with referential integrity</li>
+  <li><strong>Communication:</strong> RESTful HTTP between services</li>
+  <li><strong>Security:</strong> JWT authentication handled by the Identity API</li>
+  <li><strong>Deployment:</strong> Containerized, ready for Docker or Kubernetes</li>
+</ul>
+
+<h3>✅ Benefits</h3>
+<ul>
+  <li><strong>Horizontal Scalability:</strong> Each service can be scaled independently.</li>
+  <li><strong>Separation of Concerns:</strong> Clear boundaries between services improve maintainability.</li>
+  <li><strong>Centralized Security:</strong> Authentication and authorization are handled consistently.</li>
+  <li><strong>Observability:</strong> Logs, tracing, and error handling are easier to manage.</li>
+</ul>
