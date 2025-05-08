@@ -390,7 +390,7 @@ dotnet run
 <ul>
   <li>Ensure SQL Server is running.</li>
   <li>Use Visual Studio 2022 or higher.</li>
-  <li>For PropertyManager.API.Security, you need to run the migration:</li>
+  <li>For PropertyManager.API.Security, you must update the database with the migration already created in the project:</li>
 </ul>
-<pre><code>dotnet ef database update</code></pre>
+<pre><code> Update-Database</code></pre>
 
