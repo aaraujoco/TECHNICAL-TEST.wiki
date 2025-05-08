@@ -363,19 +363,22 @@
 <h3>✅ 3. Configure the connection string</h3>
 <p>Open <code>appsettings.json</code> and edit:</p>
 <pre>
-<p>To Projects<code>PropertyManager.API</code> and <code>PropertyManager.API.Trace</code></p>
+<p>To Projects <code>PropertyManager.API</code> and <code>PropertyManager.API.Trace</code></p>
 <code>Use the "ConnectionStrings": {
   "DefaultConnection": "Server=Server=YOU-SERVER;Database=RealEstateDB;Trusted_Connection=True;TrustServerCertificate=True;"
 }
 </code></pre>
-<p>Or use environment variables / <code>dotnet user-secrets</code> in production.</p>
+<pre>
+<p>To Projects <code>PropertyManager.API.Gateway</code> and <code>PropertyManager.API.Security</code></p>
+<code>Use the "ConnectionStrings": {
+  "DefaultConnection": "Server=Server=YOU-SERVER;Database=RealEstateDBSecurity;Trusted_Connection=True;TrustServerCertificate=True;"
+}
+</code></pre>
 
 <h3>✅ 4. Restore dependencies</h3>
 <pre><code>dotnet restore</code></pre>
-
 <h3>✅ 5. Build the solution</h3>
 <pre><code>dotnet build</code></pre>
-
 <h3>✅ 6. Run the application</h3>
 <p>Navigate to your API project folder, for example:</p>
 <pre><code>cd src/PropertyManagement.Api
