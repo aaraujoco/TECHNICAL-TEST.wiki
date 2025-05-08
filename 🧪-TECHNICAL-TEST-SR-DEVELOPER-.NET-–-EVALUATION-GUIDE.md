@@ -351,16 +351,14 @@
 <h2>🚀 Setup Instructions</h2>
 
 <h3>✅ 1. Clone the repository</h3>
-<pre>git clone https://github.com/aaraujoco/TECHNICAL-TEST.git</pre>
+<pre><code>git clone https://github.com/aaraujoco/TECHNICAL-TEST.git</code></pre>
 
 
 <h3>✅ 2. Create the database</h3>
 <ol>
-  <li>Open SQL Server Management Studio (SSMS).</li>
-  <li>Create a new database named (e.g.): <code>PropertyManagementDb</code></li>
-  <li>Execute the SQL script located in <code>/DatabaseScripts/Init.sql</code> (or the appropriate file containing schema and procedures).</li>
+  <li>Execute the SQL script located in <code>![Script SQL](https://github.com/aaraujoco/TECHNICAL-TEST/blob/main/SQLQuery.sql)</code></li>
 </ol>
-<p><strong>Note:</strong> Ensure the SQL user has sufficient privileges (e.g., <code>db_owner</code>).</p>
+<p><strong>Note:</strong> Ensure the SQL user has sufficient privileges (<code>db_owner</code>).</p>
 
 <h3>✅ 3. Configure the connection string</h3>
 <p>Open <code>appsettings.Development.json</code> or <code>appsettings.json</code> and edit:</p>
