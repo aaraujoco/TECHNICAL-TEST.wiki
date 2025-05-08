@@ -378,7 +378,7 @@
 <h3>✅ 4. Restore dependencies</h3>
 <pre><code>dotnet restore</code></pre>
 <h3>✅ 5. Configure the solution</h3>
-![image](https://github.com/user-attachments/assets/50bd8059-626c-4aaa-8b06-cc7654b3b055)
+<pre><code>You must instruct the solution to run multiple projects simultaneously PropertyManager.API, PropertyManager.API.Gateway, PropertyManager.API.Security, PropertyManager.API.Trace</code></pre>
 
 <pre><code>dotnet restore</code></pre>
 <h3>✅ 6. Build the solution</h3>
