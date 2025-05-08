@@ -363,12 +363,8 @@
 <h3>✅ 3. Configure the connection string</h3>
 <p>Open <code>appsettings.json</code> and edit:</p>
 <pre>
-<h3>✅ To Projects</h3>
-<ul>
-  <li><strong>PropertyManager.API</strong></li>
-  <li><strong>PropertyManager.API</strong></li> 
-</ul>
- <code>Use the "ConnectionStrings": {
+<p>To Projects<code>PropertyManager.API</code> and <code>PropertyManager.API.Trace</code></p>
+<code>Use the "ConnectionStrings": {
   "DefaultConnection": "Server=Server=YOU-SERVER;Database=RealEstateDB;Trusted_Connection=True;TrustServerCertificate=True;"
 }
 </code></pre>
