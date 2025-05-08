@@ -381,10 +381,10 @@
 <pre><code>dotnet build</code></pre>
 <h3>✅ 6. Run the application</h3>
 <p>Navigate to your API project folder, for example:</p>
-<pre><code>cd src/PropertyManagement.Api
+<pre><code>cd PropertyManagement.Api
 dotnet run
 </code></pre>
-<p>The API will run on <code>https://localhost:5001</code> or <code>http://localhost:5000</code>.</p>
+<p>The API will run on <code>https://localhost:7009/swagger/index.html</code> and <code>https://localhost:7167/swagger/index.html</code> and <code>http://localhost:5033/swagger/index.html</code> and <code> and <code>http://localhost:5033/swagger/index.html</code></code>.</p>
 
 <h3>✅ 7. Run the tests (optional)</h3>
 <pre><code>dotnet test</code></pre>
