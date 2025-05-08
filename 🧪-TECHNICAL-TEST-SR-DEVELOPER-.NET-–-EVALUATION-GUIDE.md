@@ -362,8 +362,14 @@
 
 <h3>✅ 3. Configure the connection string</h3>
 <p>Open <code>appsettings.json</code> and edit:</p>
-<pre><code>"ConnectionStrings": {
-  "DefaultConnection": "Server=localhost;Database=PropertyManagementDb;Trusted_Connection=True;"
+<pre>
+<h3>✅ To Projects</h3>
+<ul>
+  <li><strong>PropertyManager.API</strong></li>
+  <li><strong>PropertyManager.API</strong></li> 
+</ul>
+ <code>Use the "ConnectionStrings": {
+  "DefaultConnection": "Server=Server=YOU-SERVER;Database=RealEstateDB;Trusted_Connection=True;TrustServerCertificate=True;"
 }
 </code></pre>
 <p>Or use environment variables / <code>dotnet user-secrets</code> in production.</p>
