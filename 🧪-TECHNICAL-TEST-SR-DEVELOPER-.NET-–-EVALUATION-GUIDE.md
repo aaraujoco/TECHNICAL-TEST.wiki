@@ -384,16 +384,13 @@
 <pre><code>cd PropertyManagement.Api
 dotnet run
 </code></pre>
-<p>The API will run on <code>https://localhost:7009/swagger/index.html</code> and <code>https://localhost:7167/swagger/index.html</code> and <code>http://localhost:5033/swagger/index.html</code> and <code> and <code>http://localhost:5033/swagger/index.html</code></code>.</p>
-
-<h3>✅ 7. Run the tests (optional)</h3>
-<pre><code>dotnet test</code></pre>
+<p>The API will run on <code>https://localhost:7009/swagger/index.html</code> and <code>https://localhost:7167/swagger/index.html</code> and <code>http://localhost:5033/swagger/index.html</code> and <code>http://localhost:5033/swagger/index.html</code>.</p>
 
 <h3>🛠 Notes</h3>
 <ul>
   <li>Ensure SQL Server is running.</li>
   <li>Use Visual Studio 2022 or higher.</li>
-  <li>For EF Core Migrations (optional):</li>
+  <li>For PropertyManager.API.Security, you need to run the migration:</li>
 </ul>
 <pre><code>dotnet ef database update</code></pre>
 
