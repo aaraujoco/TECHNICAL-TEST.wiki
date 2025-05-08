@@ -379,8 +379,6 @@
 <pre><code>dotnet restore</code></pre>
 <h3>✅ 5. Configure the solution</h3>
 <pre><code>You must instruct the solution to run multiple projects simultaneously PropertyManager.API, PropertyManager.API.Gateway, PropertyManager.API.Security, PropertyManager.API.Trace</code></pre>
-
-<pre><code>dotnet restore</code></pre>
 <h3>✅ 6. Build the solution</h3>
 <pre><code>dotnet build</code></pre>
 <h3>✅ 7. Run the application</h3>
