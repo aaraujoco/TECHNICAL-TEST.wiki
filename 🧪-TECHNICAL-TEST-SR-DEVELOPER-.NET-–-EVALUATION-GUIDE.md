@@ -377,13 +377,13 @@
 
 <h3>✅ 4. Restore dependencies</h3>
 <pre><code>dotnet restore</code></pre>
-<h3>✅ 5. Build the solution</h3>
+<h3>✅ 5. Configure the solution</h3>
+![image](https://github.com/user-attachments/assets/50bd8059-626c-4aaa-8b06-cc7654b3b055)
+
+<pre><code>dotnet restore</code></pre>
+<h3>✅ 6. Build the solution</h3>
 <pre><code>dotnet build</code></pre>
-<h3>✅ 6. Run the application</h3>
-<p>Navigate to your API project folder, for example:</p>
-<pre><code>cd PropertyManagement.Api
-dotnet run
-</code></pre>
+<h3>✅ 7. Run the application</h3>
 <p>The API will run on <code>https://localhost:7009/swagger/index.html</code> and <code>https://localhost:7167/swagger/index.html</code> and <code>http://localhost:5033/swagger/index.html</code> and <code>http://localhost:5033/swagger/index.html</code>.</p>
 
 <h3>🛠 Notes</h3>
