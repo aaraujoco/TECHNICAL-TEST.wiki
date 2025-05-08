@@ -361,7 +361,7 @@
 <p><strong>Note:</strong> Ensure the SQL user has sufficient privileges (<code>db_owner</code>).</p>
 
 <h3>✅ 3. Configure the connection string</h3>
-<p>Open <code>appsettings.Development.json</code> or <code>appsettings.json</code> and edit:</p>
+<p>Open <code>appsettings.json</code> and edit:</p>
 <pre><code>"ConnectionStrings": {
   "DefaultConnection": "Server=localhost;Database=PropertyManagementDb;Trusted_Connection=True;"
 }
