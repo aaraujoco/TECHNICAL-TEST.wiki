@@ -351,10 +351,9 @@
 <h2>🚀 Setup Instructions</h2>
 
 <h3>✅ 1. Clone the repository</h3>
-<pre><code>git clone https://github.com/YOUR_ORG/YOUR_REPO_NAME.git
+<pre><code>[git clone https://github.com/YOUR_ORG/YOUR_REPO_NAME.git](https://github.com/aaraujoco/TECHNICAL-TEST.git)
 cd YOUR_REPO_NAME
 </code></pre>
-![Clone](https://github.com/user-attachments/assets/40792343-8e04-4a17-8a5b-d455fc1a92ca)
 
 
 <h3>✅ 2. Create the database</h3>
